@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="Tittle">Bienvenido a tu administrador de tareas</string>
+    <string name="button_main">Acceder</string>
+    <string name="txtuser">Usuario</string>
+    <string name="txtpassword">Contraseña</string>
 </resources>
